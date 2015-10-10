@@ -1,20 +1,33 @@
-####Offering
-Attributes:
+##Posts
 
-	- Thumbnail
-	- Title
-	- Subtitle
+	- **Thumbnail**
+	- **Title**
 	- Long description
 	- Short description (140 characters truncated from long description)
+	- userId
+	- createdAt
 
-####Trade
-Attributes:
 
-	- Offerings
-		- Offering
+##Likes
+
+	- userId
+	- postId
+		- Title
+		- Thumb
+		
+##Notifications
+	- userId
+	- postId
+		
+##Users
+
+##Trades
+	- tradeId
+	- Likes 
+		- Like
 			- ownerId
 			- offeringId
-		- Offering
+		- Likes
 			- ownerId
 			- offeringId
 	- Agreement
