@@ -1,2 +1,8 @@
+- Posts wall
+- Registration
+- Likes
+- Watch-list (things I liked)
+- Notifications
+- Camera 
 - Filtering
 - Shopping cart
