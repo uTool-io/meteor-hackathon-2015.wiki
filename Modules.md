@@ -1,0 +1,20 @@
+- Feed
+- Contacts
+- Popular
+- Query
+- Bottom Navigation
+	- Home (/home)
+	- Search (/search)
+	- Post (/post) 
+	- Profile (/my-profile)
+- /My-profile Navigation
+	- Notifications
+		- Item request
+		- Trade request
+	- User settings
+		- Username
+		- Password
+		- Email
+- Offering
+- Trade
+- Notifications
