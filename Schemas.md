@@ -22,18 +22,11 @@
 ##Users
 
 ##Trades
-	- tradeId
-	- Likes 
-		- Like
-			- ownerId
-			- offeringId
-		- Likes
-			- ownerId
-			- offeringId
-	- Agreement
-		- User
-			- ownerId
-			- Agree
-		- User
-			- ownerId
-			- Agree
+- buyer
+	- buyerId
+	- likedItem
+	- offeredItem
+- Seller
+	- sellerId
+	- likedItem
+	- verdict [yes, no, counterItem]
